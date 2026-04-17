@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuwa Kadi Bila Pressure</title>
+  <!-- Links the external CSS file to load visual styles -->
+  <link rel="stylesheet" href="index.css?v=1">
+</head>
+<body>
+
+  <header>
+    <h1>Kuwa Kadi Bila Pressure 🇰🇪</h1>
+  </header>
+
+  <main>
+    
+    <!-- Mandatory validation lock before moving to the ballot view -->
+    <div id="id-verification">
+      <h2>National ID Verification</h2>
+      <div class="input-group">
+        <label for="national-id">Enter Your 8-Digit National ID Number:</label>
+        <input type="text" id="national-id" placeholder="e.g. 12345678">
+      </div>
+      <button id="btn-verify">Verify Identity</button>
+      <p id="id-error" class="error-message"></p>
+    </div>
+
+    <!-- Voter ballot grid controlled directly by script operations -->
+    <div id="ballot-box" class="hidden">
+      <h2>Cast Your Vote</h2>
+      <p id="voter-welcome"></p>
+      
+      <div class="ballot-section">
+        <h3>President</h3>
+        <div class="candidate">
+          <input type="radio" name="President" value="Candidate A"> Candidate A (Party 1)
+        </div>
+        <div class="candidate">
+          <input type="radio" name="President" value="Candidate B"> Candidate B (Party 2)
+        </div>
+      </div>
+
+      <div class="ballot-section">
+        <h3>Governor</h3>
+        <div class="candidate">
+          <input type="radio" name="Governor" value="Candidate C"> Candidate C (Party A)
+        </div>
+        <div class="candidate">
+          <input type="radio" name="Governor" value="Candidate D"> Candidate D (Party B)
+        </div>
+      </div>
+
+      <div class="ballot-section">
+        <h3>Senator</h3>
+        <div class="candidate">
+          <input type="radio" name="Senator" value="Candidate E"> Candidate E (Independent)
+        </div>
+        <div class="candidate">
+          <input type="radio" name="Senator" value="Candidate F"> Candidate F (Party X)
+        </div>
+      </div>
+
+      <div class="ballot-section">
+        <h3>Women Rep</h3>
+        <div class="candidate">
+          <input type="radio" name="WomenRep" value="Candidate G"> Candidate G (Party Y)
+        </div>
+        <div class="candidate">
+          <input type="radio" name="WomenRep" value="Candidate H"> Candidate H (Party Z)
+        </div>
+      </div>
+
+      <div class="ballot-section">
+        <h3>MP</h3>
+        <div class="candidate">
+          <input type="radio" name="MP" value="Candidate I"> Candidate I (Party Alpha)
+        </div>
+        <div class="candidate">
+          <input type="radio" name="MP" value="Candidate J"> Candidate J (Party Beta)
+        </div>
+      </div>
+
+      <div class="ballot-section">
+        <h3>MCA</h3>
+        <div class="candidate">
+          <input type="radio" name="MCA" value="Candidate K"> Candidate K (Party Red)
+        </div>
+        <div class="candidate">
+          <input type="radio" name="MCA" value="Candidate L"> Candidate L (Party Green)
+        </div>
+      </div>
+
+      <button id="btn-submit-vote">Submit All Votes</button>
+      <p id="ballot-success" class="success-message hidden"></p>
+    </div>
+
+  </main>
+
+  <!-- Script loads after body elements to prevent reading empty nodes -->
+  <script src="index.js"></script>
+</body>
+</html>
